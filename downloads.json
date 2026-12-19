@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-12-19T12:51:42Z",
+  "total_downloads": 0,
+  "active_downloads": 0,
+  "archived_downloads": 0,
+  "releases": [
+    {
+      "tag": "v3.5.4",
+      "name": "nekodrop 3.5.4 (Stable)",
+      "prerelease": false,
+      "published_at": "2026-12-19T12:51:42Z",
+      "downloads": 0,
+      "archived": false
+    }
+  ]
+}
